@@ -1,0 +1,59 @@
+# Ignore Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+monitor_log.txt
+
+# Temporary files
+last_page_dump.txt
+latest_summary.txt
+mac_studio_state.json
+
+# Test/Development
+test.py
+test_*.py
+
+# Secrets (if anyone adds API keys)
+.env
+secrets/
+credentials.json
